@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan make:migration:*)",
+      "Bash(php artisan make:model:*)",
+      "Bash(php artisan make:controller:*)",
+      "Bash(php artisan migrate:*)",
+      "Bash(php artisan tinker:*)",
+      "Bash(while read file)",
+      "Bash(do sed -i '' \"s/route\\(''grades\\\\./route\\(''teacher.grades./g\" \"$file\")",
+      "Bash(done)",
+      "Bash(find:*)",
+      "Bash(do sed -i '' 's/\"\"grades\\\\./\"\"teacher.grades./g' \"$file\")",
+      "Bash(php artisan:*)",
+      "Bash(grep:*)"
+    ]
+  }
+}
